@@ -1,0 +1,90 @@
+<mxfile host="app.diagrams.net" pages="1">
+  <diagram name="IDEF0 A-0 Контекст" id="d1">
+
+    <mxGraphModel dx="1716" dy="1031" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="t" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=14;fontStyle=1;" value="IDEF0 A-0: Контекстная диаграмма системы VoxZone" vertex="1">
+          <mxGeometry height="40" width="960" x="100" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="bnd" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#666;dashed=1;" value="" vertex="1">
+          <mxGeometry height="700" width="1080" x="50" y="72" as="geometry" />
+        </mxCell>
+        <mxCell id="bnd_lbl" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;fontSize=9;" value="A-0" vertex="1">
+          <mxGeometry height="20" width="40" x="44" y="72" as="geometry" />
+        </mxCell>
+        <mxCell id="box" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=11;fontStyle=1;" value="A0 Система голосового оповещения VoxZone" vertex="1">
+          <mxGeometry height="160" width="300" x="400" y="290" as="geometry" />
+        </mxCell>
+        <mxCell id="i1" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;entryX=0;entryY=0.3;entryDx=0;entryDy=0;fontSize=9;" target="box" value="Текст объявления">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="140" y="338" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="i2" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;entryX=0;entryY=0.7;entryDx=0;entryDy=0;fontSize=9;" target="box" value="Учётные данные пользователя">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="140" y="402" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="o1" edge="1" parent="1" source="box" style="edgeStyle=orthogonalEdgeStyle;rounded=0;exitX=1;exitY=0.3;exitDx=0;exitDy=0;fontSize=9;" value="Воспроизведение в зоне">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="sourcePoint" />
+            <mxPoint x="1020" y="338" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="o2" edge="1" parent="1" source="box" style="edgeStyle=orthogonalEdgeStyle;rounded=0;exitX=1;exitY=0.7;exitDx=0;exitDy=0;fontSize=9;" value="Журнал событий (аудит)">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="sourcePoint" />
+            <mxPoint x="1020" y="402" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c1" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;entryX=0.3;entryY=0;entryDx=0;entryDy=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;fontSize=9;" target="box" value="Роли и права доступа">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="490" y="110" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c1_lbl" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;fontSize=1;" value="" vertex="1">
+          <mxGeometry height="20" width="80" x="450" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="m1" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;entryX=0.2;entryY=1;entryDx=0;entryDy=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;fontSize=9;" target="box" value="Flask + SQLite">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="460" y="620" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lbl_i" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=10;" value="Входы (I)" vertex="1">
+          <mxGeometry height="30" width="80" x="60" y="355" as="geometry" />
+        </mxCell>
+        <mxCell id="lbl_o" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=10;" value="Выходы (O)" vertex="1">
+          <mxGeometry height="30" width="90" x="1000" y="355" as="geometry" />
+        </mxCell>
+        <mxCell id="lbl_c" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=10;" value="Управление (C)" vertex="1">
+          <mxGeometry height="20" width="120" x="500" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="lbl_m" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=10;" value="Механизмы (M)" vertex="1">
+          <mxGeometry height="20" width="120" x="490" y="640" as="geometry" />
+        </mxCell>
+        <mxCell id="j4jtjXVpeLxtclC_dWUk-1" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;entryX=0.3;entryY=0;entryDx=0;entryDy=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;fontSize=9;" value="Расписание оповещений">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" />
+            <mxPoint x="620" y="110" as="sourcePoint" />
+            <mxPoint x="620" y="290" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="RS8lVVlhM3OkU2pmBTKL-1" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;entryX=0.2;entryY=1;entryDx=0;entryDy=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;fontSize=9;" value="Piper TTS (синтез речи)">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="560" y="620" as="sourcePoint" />
+            <mxPoint x="560" y="450" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="RS8lVVlhM3OkU2pmBTKL-3" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;entryX=0.2;entryY=1;entryDx=0;entryDy=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;fontSize=9;" value="GPIO (Raspberry Pi)">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="660" y="620" as="sourcePoint" />
+            <mxPoint x="660" y="450" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  
+  </diagram>
+</mxfile>

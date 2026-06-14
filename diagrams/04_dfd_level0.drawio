@@ -1,0 +1,58 @@
+<mxfile host="Electron">
+  <diagram name="DFD Уровень 0" id="d1">
+    <mxGraphModel dx="1201" dy="722" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="t" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=14;fontStyle=1;" value="DFD: Контекстная диаграмма системы VoxZone (Уровень 0)" vertex="1">
+          <mxGeometry height="40" width="960" x="100" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="adm" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=11;fontStyle=1;" value="Администратор" vertex="1">
+          <mxGeometry height="60" width="140" x="70" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="opr" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=11;fontStyle=1;" value="Оператор" vertex="1">
+          <mxGeometry height="60" width="140" x="960" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="zones" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=11;fontStyle=1;" value="Зоны оповещения" vertex="1">
+          <mxGeometry height="50" width="140" x="490" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="sys" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=11;fontStyle=1;" value="0 Система VoxZone" vertex="1">
+          <mxGeometry height="120" width="220" x="450" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="db" parent="1" style="shape=mxgraph.flowchart.stored_data;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=10;" value="D1: SQLite БД" vertex="1">
+          <mxGeometry height="50" width="180" x="300" y="560" as="geometry" />
+        </mxCell>
+        <mxCell id="wav" parent="1" style="shape=mxgraph.flowchart.stored_data;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=10;" value="D2: Кэш WAV" vertex="1">
+          <mxGeometry height="50" width="180" x="620" y="560" as="geometry" />
+        </mxCell>
+        <mxCell id="f_a1" edge="1" parent="1" source="adm" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=10;exitX=1;exitY=0.3;entryX=0;entryY=0.35;" target="sys" value="Управление пользователями, генерация TTS">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="f_a2" edge="1" parent="1" source="sys" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=10;exitX=0;exitY=0.7;entryX=1;entryY=0.7;" target="adm" value="Отчёты / статус">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="f_o1" edge="1" parent="1" source="opr" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=10;exitX=0;exitY=0.3;entryX=1;entryY=0.35;" target="sys" value="Генерация TTS, воспроизведение">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="f_o2" edge="1" parent="1" source="sys" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=10;exitX=1;exitY=0.7;entryX=0;entryY=0.7;" target="opr" value="Список аудио, статус зон">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="f_db1" edge="1" parent="1" source="sys" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=10;exitX=0.3;exitY=1;entryX=0.7;entryY=0;" target="db" value="Запись событий, сохранение данных">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="f_db2" edge="1" parent="1" source="db" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=10;exitX=0.3;exitY=0;entryX=0.2;entryY=0.9;" target="sys" value="Чтение пользователей, аудио, расписаний">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="f_w1" edge="1" parent="1" source="sys" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=10;exitX=0.7;exitY=1;entryX=0.3;entryY=0;" target="wav" value="Сохранение WAV">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="f_w2" edge="1" parent="1" source="wav" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=10;exitX=0.7;exitY=0;entryX=0.8;entryY=0.9;" target="sys" value="Чтение WAV для воспроизведения">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="f_gpio" edge="1" parent="1" source="sys" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=10;exitX=0.5;exitY=0;entryX=0.5;entryY=1;" target="zones" value="Аудиосигнал в зоны">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

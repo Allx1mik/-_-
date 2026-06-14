@@ -1,0 +1,109 @@
+<mxfile host="Electron">
+  <diagram name="UML Use Cases" id="d1">
+    <mxGraphModel dx="1264" dy="760" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="t" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=14;fontStyle=1;" value="UML: Диаграмма вариантов использования (Use Case Diagram)" vertex="1">
+          <mxGeometry height="40" width="960" x="100" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="bnd" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;dashed=1;verticalAlign=top;fontSize=11;fontStyle=1;" value="Система VoxZone" vertex="1">
+          <mxGeometry height="700" width="800" x="160" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="adm" parent="1" style="shape=umlActor;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=10;" value="Администратор" vertex="1">
+          <mxGeometry height="100" width="60" x="30" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="opr" parent="1" style="shape=umlActor;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=10;" value="Оператор" vertex="1">
+          <mxGeometry height="100" width="60" x="1080" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="uc_auth" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=10;" value="Авторизация в системе" vertex="1">
+          <mxGeometry height="50" width="160" x="360" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="uc_list" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=10;" value="Просмотр списка аудио" vertex="1">
+          <mxGeometry height="50" width="160" x="580" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="uc_tts" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=10;" value="Генерация TTS-объявления" vertex="1">
+          <mxGeometry height="50" width="160" x="250" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="uc_play" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=10;" value="Воспроизведение объявления" vertex="1">
+          <mxGeometry height="50" width="160" x="620" y="310" as="geometry" />
+        </mxCell>
+        <mxCell id="uc_sched" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=10;" value="Планирование оповещений" vertex="1">
+          <mxGeometry height="50" width="160" x="480" y="389" as="geometry" />
+        </mxCell>
+        <mxCell id="uc_mon" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=10;" value="Мониторинг состояния системы" vertex="1">
+          <mxGeometry height="50" width="160" x="540" y="460" as="geometry" />
+        </mxCell>
+        <mxCell id="uc_users" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=10;" value="Управление пользователями" vertex="1">
+          <mxGeometry height="50" width="160" x="240" y="570" as="geometry" />
+        </mxCell>
+        <mxCell id="uc_zones" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=10;" value="Настройка зон оповещения" vertex="1">
+          <mxGeometry height="50" width="160" x="425" y="570" as="geometry" />
+        </mxCell>
+        <mxCell id="uc_upl" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=10;" value="Загрузка аудиофайла" vertex="1">
+          <mxGeometry height="50" width="160" x="630" y="570" as="geometry" />
+        </mxCell>
+        <mxCell id="uc_del" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=10;" value="Удаление своих записей" vertex="1">
+          <mxGeometry height="50" width="160" x="710" y="680" as="geometry" />
+        </mxCell>
+        <mxCell id="adm_uc_auth" edge="1" parent="1" source="adm" style="endArrow=none;rounded=0;fontSize=9;" target="uc_auth" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="adm_uc_tts" edge="1" parent="1" source="adm" style="endArrow=none;rounded=0;fontSize=9;" target="uc_tts" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="adm_uc_sched" edge="1" parent="1" source="adm" style="endArrow=none;rounded=0;fontSize=9;" target="uc_sched" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="adm_uc_users" edge="1" parent="1" source="adm" style="endArrow=none;rounded=0;fontSize=9;" target="uc_users" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="adm_uc_zones" edge="1" parent="1" source="adm" style="endArrow=none;rounded=0;fontSize=9;" target="uc_zones" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="adm_uc_upl" edge="1" parent="1" source="adm" style="endArrow=none;rounded=0;fontSize=9;" target="uc_upl" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="adm_uc_play" edge="1" parent="1" source="adm" style="endArrow=none;rounded=0;fontSize=9;" target="uc_play" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="adm_uc_list" edge="1" parent="1" source="adm" style="endArrow=none;rounded=0;fontSize=9;" target="uc_list" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="adm_uc_mon" edge="1" parent="1" source="adm" style="endArrow=none;rounded=0;fontSize=9;" target="uc_mon" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="opr_uc_auth" edge="1" parent="1" source="opr" style="endArrow=none;rounded=0;fontSize=9;" target="uc_auth" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="opr_uc_tts" edge="1" parent="1" source="opr" style="endArrow=none;rounded=0;fontSize=9;" target="uc_tts" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="opr_uc_play" edge="1" parent="1" source="opr" style="endArrow=none;rounded=0;fontSize=9;" target="uc_play" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="opr_uc_list" edge="1" parent="1" source="opr" style="endArrow=none;rounded=0;fontSize=9;" target="uc_list" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="opr_uc_sched" edge="1" parent="1" source="opr" style="endArrow=none;rounded=0;fontSize=9;" target="uc_sched" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="opr_uc_mon" edge="1" parent="1" source="opr" style="endArrow=none;rounded=0;fontSize=9;" target="uc_mon" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="opr_uc_del" edge="1" parent="1" source="opr" style="endArrow=none;rounded=0;fontSize=9;" target="uc_del" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="inc1" edge="1" parent="1" source="uc_tts" style="edgeStyle=orthogonalEdgeStyle;dashed=1;rounded=0;fontSize=8;endArrow=open;startArrow=none;" target="uc_auth" value="«include»">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="inc2" edge="1" parent="1" source="uc_play" style="edgeStyle=orthogonalEdgeStyle;dashed=1;rounded=0;fontSize=8;endArrow=open;startArrow=none;" target="uc_auth" value="«include»">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="inc3" edge="1" parent="1" source="uc_sched" style="edgeStyle=orthogonalEdgeStyle;dashed=1;rounded=0;fontSize=8;endArrow=open;startArrow=none;" target="uc_auth" value="«include»">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
